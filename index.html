@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Earning VIP - Official Store Download</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+  body {
+    background: radial-gradient(circle at top, #0c261e 0%, #040c0a 65%, #020605 100%);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+  }
+  .store-wrap {
+    width: 100%;
+    max-width: 480px;
+    background: linear-gradient(145deg, #0a1d17, #050e0b);
+    border: 1.5px solid #ffd54f;
+    border-radius: 22px;
+    padding: 20px;
+    box-shadow: 0 12px 35px rgba(0, 230, 118, 0.18), 0 0 20px rgba(255, 213, 79, 0.15);
+  }
+  .top-badge {
+    display: inline-block;
+    background: rgba(0, 230, 118, 0.14);
+    border: 1px solid #00e676;
+    color: #00e676;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.8px;
+    margin-bottom: 14px;
+  }
+  .app-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+  .app-logo {
+    width: 82px;
+    height: 82px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #161105, #050606);
+    border: 2px solid #ffd54f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 18px rgba(255, 213, 79, 0.35);
+    flex-shrink: 0;
+  }
+  .app-logo .crown { font-size: 28px; line-height: 1; }
+  .app-logo .vip-txt {
+    font-size: 13px;
+    font-weight: 900;
+    color: #ffd54f;
+    letter-spacing: 1px;
+    margin-top: 4px;
+  }
+  .app-meta h1 {
+    font-size: 22px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+  }
+  .app-meta .dev {
+    color: #00e676;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 4px;
+  }
+  .app-meta .sub {
+    color: #9bc4b8;
+    font-size: 11px;
+    margin-top: 2px;
+  }
+  .stats-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(0, 230, 118, 0.28);
+    border-radius: 14px;
+    padding: 12px 6px;
+    text-align: center;
+    margin-bottom: 18px;
+  }
+  .stat-item { border-right: 1px solid rgba(255, 255, 255, 0.1); }
+  .stat-item:last-child { border-right: none; }
+  .stat-val { font-size: 15px; font-weight: 800; color: #ffd54f; }
+  .stat-lbl { font-size: 11px; color: #a7d7c9; margin-top: 2px; }
+  .install-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(90deg, #00e676, #aeea00, #ffd54f);
+    color: #040c0a;
+    font-size: 16px;
+    font-weight: 900;
+    padding: 15px 18px;
+    border-radius: 14px;
+    letter-spacing: 0.6px;
+    box-shadow: 0 8px 24px rgba(0, 230, 118, 0.35);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    margin-bottom: 10px;
+  }
+  .install-btn:active { transform: scale(0.97); }
+  .safe-note {
+    text-align: center;
+    font-size: 11px;
+    color: #69f0ae;
+    margin-bottom: 20px;
+  }
+  .section-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffd54f;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .preview-strip {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+  }
+  .preview-card {
+    min-width: 135px;
+    background: linear-gradient(160deg, #102b22, #06120e);
+    border: 1px solid #00e676;
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+  }
+  .preview-card .p-icon { font-size: 24px; margin-bottom: 6px; }
+  .preview-card .p-title { font-size: 12px; font-weight: 700; color: #ffd54f; }
+  .preview-card .p-desc { font-size: 10px; color: #a7d7c9; margin-top: 3px; }
+  .feature-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+  .f-box {
+    background: rgba(0, 230, 118, 0.06);
+    border: 1px solid rgba(255, 213, 79, 0.35);
+    border-radius: 12px;
+    padding: 12px;
+  }
+  .f-box h3 { font-size: 13px; color: #00e676; margin-bottom: 3px; }
+  .f-box p { font-size: 12px; color: #d5ede6; line-height: 1.4; }
+  .footer {
+    text-align: center;
+    font-size: 11px;
+    color: #7aa89b;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 12px;
+  }
+</style>
+</head>
+<body>
+  <div class="store-wrap">
+    <div class="top-badge">✔ VERIFIED VIP RELEASE • v1.0</div>
+
+    <div class="app-header">
+      <div class="app-logo">
+        <div class="crown">👑</div>
+        <div class="vip-txt">VIP</div>
+      </div>
+      <div class="app-meta">
+        <h1>Earning VIP</h1>
+        <div class="dev">Muhammad Ali Official</div>
+        <div class="sub">Instant Rewards • JazzCash & EasyPaisa</div>
+      </div>
+    </div>
+
+    <div class="stats-bar">
+      <div class="stat-item">
+        <div class="stat-val">4.9 ★</div>
+        <div class="stat-lbl">12K+ Reviews</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-val">1.8 MB</div>
+        <div class="stat-lbl">Fast APK</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-val">50K+</div>
+        <div class="stat-lbl">VIP Users</div>
+      </div>
+    </div>
+
+    <a class="install-btn" href="https://www.mediafire.com/file/zmezvrig7dwaobq/EARNING_VIP_1.0.apk/file" target="_blank" rel="noopener">
+      ⬇ INSTALL VIP APK (1.76 MB)
+    </a>
+    <div class="safe-note">🛡️ 100% Safe & Direct MediaFire Server Link</div>
+
+    <div class="section-title">
+      <span>App Highlights</span>
+      <span style="font-size:11px;color:#00e676;">Play Store Edition</span>
+    </div>
+
+    <div class="preview-strip">
+      <div class="preview-card">
+        <div class="p-icon">📅</div>
+        <div class="p-title">7-Day Streak</div>
+        <div class="p-desc">Daily bonus coins up to +50</div>
+      </div>
+      <div class="preview-card">
+        <div class="p-icon">🎡</div>
+        <div class="p-title">VIP Spin Arena</div>
+        <div class="p-desc">Spin & multiply your balance</div>
+      </div>
+      <div class="preview-card">
+        <div class="p-icon">💸</div>
+        <div class="p-title">Fast Payouts</div>
+        <div class="p-desc">EasyPaisa & JazzCash ready</div>
+      </div>
+    </div>
+
+    <div class="section-title"><span>About This App</span></div>
+    <div class="feature-list">
+      <div class="f-box">
+        <h3>⚡ Watch & Earn Rewards</h3>
+        <p>Complete quick 20-second reward tasks and watch your VIP wallet balance grow instantly.</p>
+      </div>
+      <div class="f-box">
+        <h3>💬 Live VIP Lounge Chat</h3>
+        <p>Connect with active VIP members in real time with custom profile avatars and instant sync.</p>
+      </div>
+      <div class="f-box">
+        <h3>🏦 Direct Local Withdrawals</h3>
+        <p>Redeem your coins directly into EasyPaisa or JazzCash starting from Rs. 50.</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      Developer by Muhammad Ali • All Rights Reserved © 2026
+    </div>
+  </div>
+</body>
+      </html>
+        
